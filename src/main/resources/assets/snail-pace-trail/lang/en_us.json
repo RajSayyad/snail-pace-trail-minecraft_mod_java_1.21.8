@@ -1,0 +1,4 @@
+{
+  "death.attack.challenge": "%1$s failed the challenge! Tried to walk on Grass Block",
+  "death.attack.challenge.reason": "%1$s failed the challenge: %2$s"
+}
