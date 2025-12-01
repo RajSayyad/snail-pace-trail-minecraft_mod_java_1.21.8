@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "snail-pace-trail",
+	"version": "${version}",
+	"name": "Snail Pace Trail",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/snail-pace-trail/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.sarcaraj.snailpacetrain.SnailPaceTrail"
+		]
+	},
+	"mixins": [
+		"snail-pace-trail.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
